@@ -2,7 +2,7 @@
 layout: post
 title: Ibanez TS9 Bottom Plate
 description:  
-        Developed a guitar pedal baseplate, optimizing fit and durability through testing and customer feedback, for secure pedalboard mounting. Improved mounting strength and stability by adding supporting material around screw contacts, a tensile latching hook, and alignment features.
+        Developed a guitar pedal baseplate, optimizing fit and durability through testing and customer feedback, for secure pedalboard mounting. Improved mounting strength and stability by adding supporting material around screw contacts, a retaining hook, and alignment features.
 
 skills: 
   - FDM 3D Printing
@@ -23,9 +23,9 @@ After measuring the pedal chassis and creating the base geometry, I began by imp
 {% include image-gallery.html images="Ibanez-3.jpg, Ibanez-Feature-3.jpg" height="400" %}
 Afterwards, I noticed that the floating tabs would behave as cantilevers and were now susceptible to torque. I needed supporting material to wrap around the tab so I added wall supports that connected the hovering areas to the flat back. A modeling mistake that only appeared after printing was making the screw tab sketch too thin at the sections nearest to the screw hole. This meant the wall thickness at those points were thinner than the 0.4 mm nozzle preventing the printer from extruding which left gaps. The solution is to extend the 8 mm dimensions, however, the remaining wall was strong enough in practice. This created tabs that were no longer deforming during use, but still required me to restrain the loose bottom side.  
 <br>
-## Feature 2 - Latching Hook
+## Feature 2 - Retaining Hook
 {% include image-gallery.html images="Ibanez-Pedal-Constaints.jpg" height="450" %}
-My next feature needed to address the lower segment of the baseplate. Without any other tapped holes, I could not reutilize the north end tab feature and the 2 screws alone were not enough to secure the backplate. By removing the 9V battery cover, it gave me access to a cavity with features I could utilize. I noticed a lip on the bottom side and began designing a complementary latching hook. 
+My next feature needed to address the lower segment of the baseplate. Without any other tapped holes, I could not reutilize the north end tab feature and the 2 screws alone were not enough to secure the backplate. By removing the 9V battery cover, it gave me access to a cavity with features I could utilize. I noticed a lip on the bottom side and began designing a complementary retaining hook. 
 {% include image-gallery.html images="Ibanez-2.6.jpg" height="450" %}
 I created 3 separate sketches to behave as parameters I can change to tune the fit. The *Hook Base* defined the inward clearance from the chassis perimeter, the *Hook Latch* defined the depth the latch would engage at, and the *Hook Spacer* defined the clearance between the hook and the chassis lip. Through a couple iterations, I tuned the fit of hook to pivot and then catch, making it so the plate can only insert or withdraw when at a 45° angle relative to the lip. This added an extra layer of security so the plate could not accidentally come off under normal use. The result was a load bearing feature that lessened the strain on the screw tabs fully securing the baseplate to the pedal chassis. 
 {% include image-gallery.html images="Ibanez-2.jpg, Ibanez-Fitting-(1).jpg" height="400" %}
