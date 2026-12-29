@@ -17,7 +17,7 @@ main-image: /images/Ibanez-Cover-IMG.jpg
 ---
 ## Background
 {% include image-gallery.html images="Etsy-Ibanez-(1).jpg, Etsy-Review.jpg" height="450" %}
-This project was inspired by an Etsy listing of an existing Ibanez TS9 backplate. I considered the sellers design but it showed flaws that made it incredibly weak to pulling forces. Reviews highlighted  My mission was to improve the feature strength so it could be taken on and off the pedalboard repeatedly without failing or plastically deforming. This guitar pedal was unique in that it only had 2 backplate screws located on the top corners. My biggest challenge was designing a backplate 
+A guitar pedal bottom plate is a guitar pedal accessory that covers the pedal's original bottom surface (which is non-uniform and has rubber backing) and creates a smooth plastic surface that Velcro can strongly adhere to. This project was inspired by several pre-existing versions of this product on listed across Etsy. I read customer reviews reporting product failure in common locations and began by conducting root-cause failure analysis (RCFA) of these designs. The immediate cause was pulling the pedal, with the attached bottom plate, off of the pedalboard, the root cause was the screw tabs failing from the pulling forces, and the contributing causes were the thickness of the screw tabs and lack of lower plate restraint. My mission was to address these causes through design so it could be taken on and off the pedalboard repeatedly without failing or plastically deforming. My biggest challenge was that this guitar pedal only had 2 backplate screws located on the top corners.
 <br>
 ## Feature 1 - Screw Tabs
 {% include image-gallery.html images="Ibanez-Sketch.jpg, Ibanez-2.5.jpg" height="450" %}
@@ -36,8 +36,8 @@ I created 3 separate sketches to behave as parameters I can change to tune the f
 To ensure the lower section resisted all forces, I had to create a feature that opposed forces in the lateral direction. I added a symmetrical alignment feature that fit to the inner chassis wall which aided in alignment when inserting and prevented yaw. This finalized my first revision of the design.
 {% include image-gallery.html images="Ibanez-Fitting-(2).jpg" height="450" %}
 <br>
-## Finite Element Analysis (FEA) Static Structural Simulation
-
+## ANSYS Static Structural Finite Element Analysis (FEA)
+My goal 
 ## Completed Baseplate
 {% include image-gallery.html images="Ibanez-1.jpg" height="600" %}
 {% include image-gallery.html images="Ibanez-Installed.jpg, Finished-Pedalboard.jpg" height="400" %}
