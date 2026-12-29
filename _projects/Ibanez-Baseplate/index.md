@@ -1,9 +1,7 @@
 ---
 layout: post
 title: Ibanez TS9 Guitar Pedal Bottom Plate
-description: • Designed and prototyped a 3D-printed guitar pedal baseplate in SolidWorks, integrating reinforced screw tab
-contacts, a retaining hook, and alignment features to address 3 identified failure modes • Conducted root-cause failure analysis (RCFA) of competitor baseplate designs using customer photos and reviews to identify failure modes and stress concentrations in design features • Performed static structural finite element analysis (FEA) in ANSYS, demonstrating an 87.3% reduction in
-predicted peak tensile stress relative to reconstructed competitor design under equivalent loading conditions
+description: • Designed and prototyped a 3D-printed guitar pedal baseplate in SolidWorks, integrating reinforced screw tab contacts, a retaining hook, and alignment features to address 3 identified failure modes • Conducted root-cause failure analysis (RCFA) of competitor baseplate designs using customer photos and reviews to identify failure modes and stress concentrations in design features • Performed static structural finite element analysis (FEA) in ANSYS, demonstrating an 87.3% reduction in predicted peak tensile stress relative to reconstructed competitor design under equivalent loading conditions
 
 skills: 
   - FDM 3D Printing
