@@ -1,13 +1,21 @@
 ---
 layout: post
-title: Ibanez TS9 Bottom Plate
+title: Ibanez TS9 Guitar Pedal Bottom Plate
 description:  
-        Developed a guitar pedal baseplate, optimizing fit and durability through testing and customer feedback, for secure pedalboard mounting. Improved mounting strength and stability by adding supporting material around screw contacts, a retaining hook, and alignment features.
+• Designed and prototyped a 3D-printed guitar pedal baseplate in SolidWorks, integrating reinforced screw tab
+contacts, a retaining hook, and alignment features to address 3 identified failure modes
+• Conducted root-cause failure analysis (RCFA) of competitor baseplate designs using customer photos and reviews
+to identify failure modes and stress concentrations in design features
+• Performed static structural finite element analysis (FEA) in ANSYS, demonstrating an 87.3% reduction in
+predicted peak tensile stress relative to reconstructed competitor design under equivalent loading conditions
 
 skills: 
   - FDM 3D Printing
   - SolidWorks
+  - ANSYS
   - Bambu Slicer
+  - SpaceClaim
+  - R&D
 
 main-image: /images/Ibanez-Cover-IMG.jpg
 ---
@@ -34,7 +42,7 @@ I created 3 separate sketches to behave as parameters I can change to tune the f
 To ensure the lower section resisted all forces, I had to create a feature that opposed forces in the lateral direction. I added a symmetrical alignment feature that fit to the inner chassis wall which aided in alignment when inserting and prevented yaw. This finalized my first revision of the design.
 {% include image-gallery.html images="Ibanez-Fitting-(2).jpg" height="450" %}
 <br>
-## FEA Simulation
+## Finite Element Analysis (FEA) Static Structural Simulation
 
 ## Completed Baseplate
 {% include image-gallery.html images="Ibanez-1.jpg" height="600" %}
